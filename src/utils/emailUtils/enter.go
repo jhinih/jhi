@@ -159,5 +159,5 @@ func SendResume(to string) error {
 </body>
 </html>
 	`
-	return Send([]string{to}, "[你好] [jhinih的简历已送达]", fmt.Sprintf(message))
+	return Send([]string{to}, "[你好] [jhinih的简历已送达]", message)
 }

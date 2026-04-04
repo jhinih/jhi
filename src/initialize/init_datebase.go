@@ -6,6 +6,7 @@ import (
 	"jhi/src/internal/config"
 	"jhi/src/pkg/database"
 	"jhi/src/pkg/mysqlx"
+	"jhi/src/pkg/postgresqlx"
 	"jhi/src/pkg/redisx"
 )
 
@@ -14,6 +15,8 @@ func InitDataBase(config config.Config) {
 		switch name {
 		case "mysql":
 			database.InitDataBases(mysqlx.NewMySql(), config)
+		case "postgresql":
+			database.InitDataBases(postgresqlx.NewPostgresql(), config)
 		case "milvus":
 			fmt.Println("milvus启动")
 			continue

@@ -1,2 +1,5 @@
 /src/config/config.yaml
 /deployments/docker/docker-compose.yml
+/logs/
+/.workbuddy/
+/docs/
